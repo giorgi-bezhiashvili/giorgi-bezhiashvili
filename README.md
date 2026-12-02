@@ -53,7 +53,7 @@
 
 ### 🌟 About Me
 
-- 🥋 Martial arts & calisthenics — my second language after TypeScript
+- 🥋 calisthenics — my second language after TypeScript
 - ♟ Chess, mathematics, working out
 - 🐧 Daily driving Linux and Windows too 😆
 - 📍 Tbilisi, Georgia
