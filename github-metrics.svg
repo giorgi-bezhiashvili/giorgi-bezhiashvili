@@ -30,8 +30,8 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -153,14 +153,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="194.58727558486822" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="194.58727558486822" y="0" width="105.13405791940285" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="299.72133350427106" y="0" width="62.94658670579242" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="362.66792021006347" y="0" width="48.83138416831669" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="411.49930437838015" y="0" width="39.807125254626" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="451.3064296330062" y="0" width="6.761859992497732" height="8" fill="#dd1100"/>
-                    <rect mask="url(#languages-bar)" x="458.0682896255039" y="0" width="1.483948471769158" height="8" fill="#aace60"/>
-                    <rect mask="url(#languages-bar)" x="459.55223809727306" y="0" width="0.4477619027269317" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="196.86549317787242" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="196.86549317787242" y="0" width="104.23162092847217" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="301.0971141063446" y="0" width="62.40627341987624" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="363.5033875262209" y="0" width="48.412231248093455" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="411.91561877431434" y="0" width="39.465433674910464" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="451.3810524492248" y="0" width="6.70381835779357" height="8" fill="#dd1100"/>
+                    <rect mask="url(#languages-bar)" x="458.0848708070184" y="0" width="1.4712107346356196" height="8" fill="#aace60"/>
+                    <rect mask="url(#languages-bar)" x="459.556081541654" y="0" width="0.4439184583460436" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
