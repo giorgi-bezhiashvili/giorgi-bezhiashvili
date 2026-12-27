@@ -54,7 +54,7 @@
 ### 🌟 About Me
 
 - 🥋 calisthenics — my second language after TypeScript
-- ♟ Chess, mathematics, working out
+- ♟ Chess, mathematics, working out. 1600 elo btw
 - 🐧 Daily driving Linux and Windows too 😆
 - 📍 Tbilisi, Georgia
 
